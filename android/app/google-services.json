@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "483977983956",
+    "project_id": "indexly-9d5dd",
+    "storage_bucket": "indexly-9d5dd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:483977983956:android:94d44aa357d6be198fc841",
+        "android_client_info": {
+          "package_name": "com.example.bmi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5M7F8BWQpTSW96Xbpp5MxuPcjNuaJ8No"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
